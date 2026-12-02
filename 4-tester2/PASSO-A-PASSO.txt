@@ -1,0 +1,51 @@
+PASSO A PASSO — TESTER 2
+============================================================
+Você é o nº 4 da fila. Fila: 1 Dev 1, 2 Dev 2, 3 Tester 1, 4 Tester 2, 5 Documentador, 6 Scrum Master, 7 Domínio (só no final).
+Só comece depois que o Scrum Master avisar que a pessoa anterior já enviou a parte dela.
+
+O que você precisa ter: Git instalado, conta no GitHub, o convite de
+colaborador do repositório aceito e o VS Code (ou qualquer terminal).
+NÃO edite nenhum arquivo do projeto. Sua parte já está pronta neste zip.
+
+PASSO 0 — Só na primeira vez neste computador
+   No terminal, rode (troque pelos seus dados do GitHub):
+      git config --global user.name "Seu Nome Completo"
+      git config --global user.email "email-da-sua-conta-do-github"
+
+PASSO 1 — Baixar o projeto atualizado
+   Crie uma pasta nova (ex.: Documentos\projeto), clique com o botão direito
+   nela > "Abrir no Terminal" e rode:
+      git clone https://github.com/Pyndio/mateus-lima-fisioterapia.git
+
+PASSO 2 — Colocar a sua parte
+   a) Descompacte este zip.
+   b) Entre na pasta "mateus-lima-fisioterapia" que veio dentro do zip,
+      aperte Ctrl+A (selecionar tudo) e Ctrl+C (copiar).
+   c) Entre na pasta "mateus-lima-fisioterapia" que você baixou no passo 1 e
+      aperte Ctrl+V. Se perguntar, escolha "Substituir os arquivos no destino".
+   Não apague nada.
+
+PASSO 3 — Conferir (muito importante)
+   No terminal:
+      cd mateus-lima-fisioterapia
+      git status --short
+   Devem aparecer SOMENTE estes arquivos (o símbolo na frente pode ser ?? ou M, tanto faz):
+      tests/qa-mensagens.js
+      docs/qa-tester2-mensagens.md
+   Se aparecer qualquer outra coisa, PARE e avise o Scrum Master.
+
+PASSO 4 — Testar rapidinho
+   Abra o index.html, aperte F12, vá na aba Console, cole o conteúdo de tests/qa-mensagens.js e tecle Enter. Deve aparecer uma tabela de testes.
+
+PASSO 5 — Enviar
+      git add .
+      git commit -m "test: adiciona QA de mensagens e celular (Tester 2)"
+      git push
+   - Na primeira vez, o navegador pode abrir pedindo login no GitHub: faça login.
+   - Se o push for recusado (mensagem "rejected"), rode:
+        git pull --no-rebase --no-edit
+        git push
+   - Se abrir uma tela estranha de texto (vim), digite :wq e tecle Enter.
+
+PASSO 6 — Avisar o grupo
+   Mande no grupo: "Tester 2 enviado". Pronto!
