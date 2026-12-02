@@ -6,7 +6,7 @@
 | --- | --- |
 | Serviço | GitHub Pages |
 | Repositório | https://github.com/Pyndio/mateus-lima-fisioterapia |
-| **Site no ar** | **https://pyndio.github.io/mateus-lima-fisioterapia/** |
+| **Site no ar** | **https://mateuslimafisio.com.br/** |
 | Branch publicada | `main` (pasta raiz) |
 | Custo | Gratuito (exige repositório público) |
 
@@ -54,3 +54,22 @@ O GitHub atualiza o site sozinho em cerca de 1 minuto. Para ver a mudança, abra
 | Site antigo depois de atualizar | Cache do navegador | Ctrl + F5 |
 | Imagens quebradas | Nome de arquivo diferente (maiúsculas contam) ou pasta errada | Conferir `assets/images/` e os caminhos em `js/main.js` |
 | Estilo ou comportamento sumiu | Pastas `css/` ou `js/` não foram enviadas | Conferir se estão no repositório |
+
+
+## Domínio próprio: mateuslimafisio.com.br
+
+Domínio registrado no Registro.br (1 ano), no CPF do Mateus.
+
+Registros de DNS (painel do Registro.br):
+
+| Tipo | Nome | Valor |
+| --- | --- | --- |
+| A | (raiz, em branco) | 185.199.108.153 |
+| A | (raiz, em branco) | 185.199.109.153 |
+| A | (raiz, em branco) | 185.199.110.153 |
+| A | (raiz, em branco) | 185.199.111.153 |
+| CNAME | www | pyndio.github.io |
+
+No GitHub: Settings → Pages → Custom domain = `mateuslimafisio.com.br` e **Enforce HTTPS** marcado.
+O site passa a abrir em https://mateuslimafisio.com.br/ (o endereço antigo do GitHub Pages redireciona para ele).
+Renovação: o domínio vale por 1 ano, então anotar a data para renovar no Registro.br.

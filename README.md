@@ -4,7 +4,7 @@ Site institucional de fisioterapia domiciliar, desenvolvido como projeto acadêm
 
 ## Site no ar
 
-**https://pyndio.github.io/mateus-lima-fisioterapia/**
+**https://mateuslimafisio.com.br/**
 
 > Projeto acadêmico. Não é o site oficial do profissional.
 
