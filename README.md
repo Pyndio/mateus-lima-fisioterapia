@@ -102,7 +102,7 @@ Branch principal: `main`, publicada pelo GitHub Pages. Commits seguem o padrão 
 | --- | --- | --- |
 | [PREENCHER] | [PREENCHER] | [PREENCHER] |
 
-**Disciplina / Professor:** [Felipe]
+**Disciplina / Professor:** [PREENCHER]
 
 ## Licença
 
