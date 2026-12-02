@@ -1,0 +1,77 @@
+/* ==========================================================================
+   gota-nav.css  |  Responsável: Dev 2   (versão 2)
+   Pílula "estilo ilha do iPhone":
+   - No topo da página a barra fica CAMUFLADA (sem moldura, só logo, links e botão).
+   - Ao rolar para baixo, a pílula surge com um "plim".
+   - Ao voltar ao topo, ela encolhe e se funde à barra de novo.
+   O mouse NÃO aciona nada. Quem liga/desliga é js/gota-nav.js (classes
+   .pill-on, .pill-merging e .pill-static). Carregado DEPOIS de css/style.css.
+   ========================================================================== */
+
+/* 1. Zera o visual antigo da barra; fundo, borda e sombra agora vêm da camada ::before */
+html body nav.pill,
+html body nav.pill.is-scrolled {
+  position: relative;
+  isolation: isolate;
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+/* 2. A camada da pílula: invisível por padrão (barra camuflada) */
+nav.pill::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  z-index: -1;
+  border-radius: inherit;
+  background: rgba(28, 38, 31, 0.84);
+  border: 1px solid rgba(249, 247, 241, 0.18);
+  box-shadow: 0 20px 45px -15px rgba(10, 15, 12, 0.55), 0 0 0 0 rgba(223, 184, 163, 0);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  opacity: 0;
+  transform: translateY(-8px) scale(0.97, 0.35);
+  transform-origin: 50% 0;
+  pointer-events: none;
+}
+
+/* 3. Pílula visível: surge com o "plim" */
+nav.pill.pill-on::before {
+  opacity: 1;
+  transform: none;
+  animation: pillPlim 650ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+/* 4. Voltando ao topo: encolhe e se funde à barra */
+nav.pill.pill-merging::before {
+  animation: pillMerge 450ms cubic-bezier(0.4, 0, 0.6, 1) both;
+}
+
+/* 5. Página aberta já rolada (F5 no meio do site): aparece sem animação */
+nav.pill.pill-on.pill-static::before {
+  animation: none;
+}
+
+@keyframes pillPlim {
+  0%   { opacity: 0; transform: translateY(-14px) scale(0.55, 0.35);
+         box-shadow: 0 20px 45px -15px rgba(10, 15, 12, 0.55), 0 0 0 0 rgba(223, 184, 163, 0); }
+  45%  { opacity: 1; transform: translateY(3px) scale(1.035, 1.12);       /* passa um pouco do tamanho */
+         box-shadow: 0 20px 45px -15px rgba(10, 15, 12, 0.55), 0 0 0 8px rgba(223, 184, 163, 0.22); }
+  70%  { transform: translateY(-1px) scale(0.99, 0.97); }
+  100% { opacity: 1; transform: none;
+         box-shadow: 0 20px 45px -15px rgba(10, 15, 12, 0.55), 0 0 0 14px rgba(223, 184, 163, 0); }
+}
+
+@keyframes pillMerge {
+  0%   { opacity: 1; transform: none; }
+  100% { opacity: 0; transform: translateY(-8px) scale(0.97, 0.35); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  nav.pill.pill-on::before,
+  nav.pill.pill-merging::before { animation: none; }
+  nav.pill.pill-merging::before { opacity: 0; }
+}
