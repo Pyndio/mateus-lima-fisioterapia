@@ -2,6 +2,22 @@
 
 Todas as mudanças relevantes do projeto. Formato: [versão] data.
 
+## [1.2.0] 2026-12-03 — Páginas internas
+
+### Adicionado
+- `agendamento/`: simulador "Monte sua solicitação" (cidade, atendimento, dia, período e observação) que monta a mensagem e abre o WhatsApp. Pode vir preenchido pela home. Nada é armazenado.
+- `area-de-atendimento/`: mapa de Pernambuco por município (limites do IBGE, carregados no navegador), com destaque para a Região Metropolitana do Recife, painel por município e botão de WhatsApp. Se a API do IBGE estiver fora do ar, a lista de municípios continua funcionando.
+- `especialidades/`, `central-do-paciente/` (preparação, orientações educativas e perguntas frequentes) e `contato/`.
+- Home: formulário rápido "Peça seu atendimento" e cartões de atalho para as páginas novas (`css/integracao.css`).
+- `assets/paginas.css` e `assets/paginas.js`: menu, rodapé e botão de WhatsApp compartilhados pelas páginas internas.
+- `sitemap.xml` e `robots.txt`.
+
+### Alterado
+- Documentação atualizada para a versão 1.2: `README.md`, `docs/DOCUMENTACAO.md`, `docs/escopo.md`, `docs/requisitos.md`, `docs/mapa-do-site.md`, `docs/testes.md` e `docs/creditos.md`.
+- `index.html`: menu com seis links do mesmo tamanho (sem quebra de linha), botão "Agendar" levando ao agendamento, e atalhos logo após o topo.
+- O cabeçalho das páginas internas passou a ser o mesmo da home (camuflado no topo, surge ao rolar).
+- O menu de celular das páginas internas é o mesmo painel da home, com a mesma lista de links, e o "Contato" repetido foi removido. Em telas baixas o botão do WhatsApp aparece inteiro.
+
 ## [1.1.0] 2026-11-30 — Acabamento final
 
 ### Adicionado

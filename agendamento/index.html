@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solicitar atendimento | Mateus Lima, Fisioterapia Domiciliar</title>
+<meta name="description" content="Escolha cidade, atendimento, dia e período e envie sua solicitação ao fisioterapeuta Mateus Lima pelo WhatsApp. Grande Recife.">
+<link rel="canonical" href="https://mateuslimafisio.com.br/agendamento/">
+<meta name="theme-color" content="#1c261f">
+<link rel="icon" href="../assets/images/favicon-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/paginas.css">
+<style>
+:root{--dk:#1c261f;--dk2:#223028;--ink:#1b241d;--mut:#5d655c;--gr:#3d6b4a;--peach:#dfb8a3;--line:#d5dcc6;--g1:#0e8a58;--g2:#22b673}
+*{box-sizing:border-box;margin:0}
+body{font:400 1rem/1.6 'Plus Jakarta Sans',system-ui,sans-serif;background:#141b16;color:var(--ink);min-height:100vh}
+h1,h2,legend{font-family:Lora,Georgia,serif;font-weight:500}
+a{color:inherit}:focus-visible{outline:3px solid var(--g2);outline-offset:3px}[hidden]{display:none!important}
+.bar{max-width:1180px;margin:18px auto 14px;padding:10px 12px 10px 18px;display:flex;align-items:center;justify-content:space-between;gap:14px;background:#e9efe0;border-radius:22px;width:calc(100% - 28px)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;line-height:1.15}.logo i{width:36px;height:36px;border-radius:50%;background:var(--dk);color:#dfe8cf;display:grid;place-items:center;font:600 1.05rem Lora,serif;font-style:normal}
+.logo b{display:block;font:600 1rem Lora,serif}.logo small{font-size:.7rem;color:var(--mut)}
+.bar nav{display:flex;gap:4px;font-size:.88rem}.bar nav a{padding:8px 14px;border-radius:999px;text-decoration:none;color:#33402f}.bar nav a:hover{background:rgba(0,0,0,.07)}
+.pill{padding:10px 20px;border-radius:999px;background:var(--dk);color:#fff;text-decoration:none;font-weight:600;font-size:.9rem}
+.stage{max-width:1180px;margin:0 auto 40px;width:calc(100% - 28px);display:grid;grid-template-columns:1fr 1.02fr;border-radius:28px;overflow:hidden;background:var(--dk)}
+.side{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:48px 42px;color:#eef0e6;background:radial-gradient(520px 380px at 15% 0%,rgba(110,150,100,.35),transparent 65%),var(--dk2);overflow:hidden}
+.side>img.leaf{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.22;pointer-events:none}
+.side>*:not(.leaf){position:relative}
+.tag{display:inline-block;padding:7px 14px;border:1px solid rgba(255,255,255,.22);border-radius:999px;background:rgba(0,0,0,.25);font-size:.82rem;color:#d3dccb;margin-bottom:22px}
+.side h1{font-size:clamp(2.1rem,4.2vw,3.2rem);line-height:1.08;margin-bottom:16px}.side h1 em{color:var(--peach)}
+.side>p{color:#c3cbbb;max-width:40ch;margin-bottom:26px}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:28px;width:100%}
+.feat div{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:14px}
+.feat svg{flex:none;width:30px;height:30px;padding:6px;border-radius:50%;background:rgba(255,255,255,.1);stroke:#c9e0b6;fill:none;stroke-width:1.7}
+.feat b{display:block;font-size:.88rem;line-height:1.25}.feat span{font-size:.76rem;color:#aebaa5;line-height:1.3;display:block}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.go{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border:0;border-radius:999px;font:600 .95rem 'Plus Jakarta Sans',sans-serif;text-decoration:none;color:#fff;background:linear-gradient(135deg,var(--g1),var(--g2));box-shadow:0 8px 22px rgba(14,138,88,.32);cursor:pointer}
+.go svg{width:19px;height:19px;fill:#fff}.go[aria-disabled=true]{background:#aeb8a5;box-shadow:none;cursor:not-allowed}
+.ghost{display:inline-flex;align-items:center;padding:14px 22px;border-radius:999px;border:1px solid rgba(255,255,255,.3);text-decoration:none;font-weight:500;font-size:.92rem;color:#eef0e6}
+.card{padding:40px;background:linear-gradient(150deg,#f7f9f1,#e4eed6)}
+.card h2{font-size:1.75rem;color:var(--gr);line-height:1.15}.card>p{color:var(--mut);font-size:.92rem;margin:4px 0 20px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+label.f{display:block;position:relative}.f span{position:absolute;left:16px;top:7px;font-size:.7rem;color:var(--mut);pointer-events:none}
+.f input,.f select,.f textarea{width:100%;font:inherit;font-size:.93rem;padding:25px 16px 9px;border:1px solid var(--line);border-radius:16px;background:#fff;color:var(--ink)}
+.f textarea{min-height:84px;resize:vertical;border-radius:18px}
+.sched{background:rgba(255,255,255,.7);border:1px solid var(--line);border-radius:20px;padding:16px;margin:4px 0 12px}
+.sched h3{font:600 .92rem 'Plus Jakarta Sans',sans-serif;color:var(--gr);margin-bottom:12px}
+.days{display:flex;align-items:center;gap:6px}.days .nav{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:1rem;cursor:pointer;color:var(--gr)}
+.days .nav:disabled{opacity:.35;cursor:default}
+.strip{flex:1;display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.dia{border:1px solid var(--line);background:#fff;border-radius:14px;padding:7px 2px;font:inherit;cursor:pointer;line-height:1.2;color:var(--ink)}
+.dia small{display:block;font-size:.68rem;color:var(--mut)}.dia b{font:600 1.25rem Lora,serif;display:block}
+.dia[aria-pressed=true]{background:linear-gradient(160deg,var(--g1),var(--g2));border-color:transparent;color:#fff}.dia[aria-pressed=true] small{color:#e6f5ec}
+.dia.fim small{color:#8a6a58}.dia.fim[aria-pressed=true] small{color:#fff}
+.skip{margin-top:10px;background:none;border:0;font:inherit;font-size:.82rem;color:var(--gr);text-decoration:underline;cursor:pointer;padding:0}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}
+.slots label{position:relative}.slots input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.slots span{display:block;text-align:center;padding:9px 4px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:.86rem;font-weight:500;line-height:1.25}
+.slots small{display:block;font-size:.68rem;color:var(--mut);font-weight:400}
+.slots input:checked+span{background:var(--dk);border-color:var(--dk);color:#fff}.slots input:checked+span small{color:#c3cbbb}
+.slots input:focus-visible+span{outline:3px solid var(--g2);outline-offset:2px}
+.prev{background:#fff;border:1px dashed #aebaa5;border-radius:16px;padding:12px 16px;margin:12px 0 16px}
+.prev h3{font:600 .82rem 'Plus Jakarta Sans',sans-serif;color:var(--gr);margin-bottom:4px}.prev pre{white-space:pre-wrap;font:inherit;font-size:.86rem}
+.foot{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.foot small{font-size:.78rem;color:var(--mut);max-width:30ch}
+.hint{font-size:.85rem;color:#8a4b2f;margin-top:8px;min-height:1.3em}
+.note{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:.8rem;color:var(--mut)}.note p+p{margin-top:4px}
+@media(max-width:900px){.stage{grid-template-columns:1fr}.bar nav{display:none}.side{padding:34px 24px}.card{padding:28px 18px}.feat{grid-template-columns:1fr}.logo small{display:none}}
+@media(max-width:520px){.row{grid-template-columns:1fr}.slots{grid-template-columns:1fr 1fr}.sched{padding:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body data-base="../" data-pagina="agendamento">
+
+<main class="stage">
+  <section class="side" aria-labelledby="t">
+    <img class="leaf" src="../assets/images/planta-hero.jpg" alt="" onerror="this.remove()">
+    <span class="tag">Fisioterapia no conforto da sua casa</span>
+    <h1 id="t">Solicite seu atendimento, <em>no seu ritmo</em></h1>
+    <p>Escolha cidade, atendimento, dia e período. A mensagem fica pronta e você revisa antes de enviar pelo WhatsApp.</p>
+    <div class="feat">
+      <div><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><p><b>CREFITO 355970-F</b><span>Fisioterapeuta registrado</span></p></div>
+      <div><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg><p><b>Atendimento individual</b><span>Plano definido na avaliação</span></p></div>
+      <div><svg viewBox="0 0 24 24"><path d="M4 12h5l2-6 3 12 2-6h4"/></svg><p><b>Equipamentos na sua casa</b><span>Eu levo o necessário</span></p></div>
+      <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><p><b>Sessões de 40 a 50 min</b><span>Segunda a sexta, a partir das 9h</span></p></div>
+    </div>
+    <div class="cta"><a class="go" href="#form"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.1.5.1.7-.1l1-1.200c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.8-.1 1.400Z"/></svg>Solicitar atendimento</a><a class="ghost" href="../#sobre">Conhecer o Mateus</a></div>
+  </section>
+
+  <section class="card" id="form" aria-labelledby="f">
+    <h2 id="f">Monte sua solicitação</h2>
+    <p>Preencha o que souber. O que faltar, o Mateus combina com você.</p>
+
+    <div class="row">
+      <label class="f"><span>Seu nome (opcional)</span><input type="text" id="nome" maxlength="50" autocomplete="given-name"></label>
+      <label class="f"><span>Cidade</span>
+        <select id="cidade"><option value="">Selecione</option><option>Recife</option><option>Olinda</option><option>Paulista</option><option>Jaboatão dos Guararapes</option><option value="rm">Outro município da Região Metropolitana</option><option value="pe">Outra localidade de Pernambuco</option></select></label>
+    </div>
+    <div class="row" id="outraBox" hidden><label class="f" style="grid-column:1/-1"><span>Qual é a cidade?</span><input type="text" id="outra" maxlength="60"></label></div>
+    <div class="row"><label class="f" style="grid-column:1/-1"><span>Tipo de atendimento</span>
+      <select id="tipo"><option value="">Selecione</option><option>Fisioterapia domiciliar</option><option>Reabilitação ortopédica</option><option>Fisioterapia respiratória</option><option>Fisioterapia neurológica</option><option>Atendimento para idosos</option><option>Ainda não sei qual atendimento preciso</option></select></label></div>
+
+    <div class="sched">
+      <h3>Escolha o dia e o período</h3>
+      <div class="days">
+        <button type="button" class="nav" id="prev" aria-label="Dias anteriores">&#8249;</button>
+        <div class="strip" id="strip" role="group" aria-label="Dias disponíveis para escolher"></div>
+        <button type="button" class="nav" id="next" aria-label="Próximos dias">&#8250;</button>
+      </div>
+      <button type="button" class="skip" id="skip">Ainda não sei o dia (a combinar)</button>
+      <div class="slots" role="radiogroup" aria-label="Período preferido">
+        <label><input type="radio" name="periodo" value="Manhã"><span>Manhã<small>9h às 12h</small></span></label>
+        <label><input type="radio" name="periodo" value="Tarde"><span>Tarde<small>12h às 18h</small></span></label>
+        <label><input type="radio" name="periodo" value="Noite"><span>Noite<small>sob consulta</small></span></label>
+        <label><input type="radio" name="periodo" value="A combinar"><span>A combinar<small>decidimos juntos</small></span></label>
+      </div>
+    </div>
+
+    <label class="f"><span>Observação sobre o local ou o horário (opcional)</span><textarea id="obs" maxlength="200"></textarea></label>
+    <p style="font-size:.78rem;color:var(--mut);margin:6px 4px 0">Não é preciso informar sintomas ou dados de saúde aqui.</p>
+
+    <div class="prev" aria-live="polite"><h3>Prévia da sua mensagem</h3><pre id="msg"></pre></div>
+    <div class="foot">
+      <a class="go" id="send" role="button" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.1.5.1.7-.1l1-1.200c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.8-.1 1.400Z"/></svg>Revisar e enviar no WhatsApp</a>
+      <small>Nada é guardado: as informações só vão ao WhatsApp se você enviar.</small>
+    </div>
+    <p class="hint" id="hint" role="status"></p>
+    <div class="note"><p>Os horários são uma referência. Quem confirma a disponibilidade é o Mateus, pelo WhatsApp.</p><p>Este simulador não substitui a avaliação fisioterapêutica. Em emergência, ligue 192 (SAMU).</p></div>
+  </section>
+</main>
+
+<script src="../assets/paginas.js"></script>
+<script>
+var NUMERO = "5581984259513"; // 55 + DDD + número
+var $ = function (s) { return document.querySelector(s); };
+var SEM = ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"];
+var dias = [], pag = 0, sel = -1, POR_PAGINA = 5;
+for (var i = 0; i < 15; i++) { var d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() + i); dias.push(d); }
+
+function desenhar() {
+  $("#strip").innerHTML = dias.slice(pag * POR_PAGINA, pag * POR_PAGINA + POR_PAGINA).map(function (d, k) {
+    var n = pag * POR_PAGINA + k, g = d.getDay(), rot = n === 0 ? "Hoje" : n === 1 ? "Amanhã" : SEM[g];
+    return '<button type="button" class="dia' + (g === 0 || g === 6 ? ' fim' : '') + '" data-n="' + n + '" aria-pressed="' + (n === sel) + '"' +
+      ' aria-label="' + d.toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long" }) + '"><small>' + rot + '</small><b>' + d.getDate() + '</b></button>';
+  }).join("");
+  $("#prev").disabled = pag === 0; $("#next").disabled = (pag + 1) * POR_PAGINA >= dias.length;
+}
+function escolha(n) { var e = document.querySelector('input[name="' + n + '"]:checked'); return e ? e.value : ""; }
+
+function montar() {
+  var c = $("#cidade").value, outra = $("#outra").value.trim(), nome = $("#nome").value.trim(), tipo = $("#tipo").value, obs = $("#obs").value.trim();
+  $("#outraBox").hidden = !(c === "rm" || c === "pe");
+  var cidade = c === "rm" ? (outra || "…") + " (Região Metropolitana do Recife)" : c === "pe" ? (outra || "…") + " (outra localidade de Pernambuco)" : c;
+  var dia = "a combinar";
+  if (sel > -1) { var d = dias[sel], g = d.getDay(); dia = d.toLocaleDateString("pt-BR", { weekday: "long", day: "2-digit", month: "2-digit", year: "numeric" }) + (g === 0 || g === 6 ? " (fim de semana, sob consulta)" : ""); }
+  var texto = "Olá, Mateus!" + (nome ? " Meu nome é " + nome + "." : "") + " Vim pelo seu site e gostaria de solicitar um atendimento.\n\n" +
+    "Cidade: " + (cidade || "…") + "\nAtendimento: " + (tipo || "…") + "\nDia preferido: " + dia + "\nPeríodo preferido: " + (escolha("periodo") || "A combinar") + "\n" +
+    (obs ? "Observação: " + obs + "\n" : "") + "\n" +
+    (c === "pe" ? "Gostaria de saber se há possibilidade de atendimento nessa localidade.\n" : "") + "Poderia me informar a disponibilidade? Obrigado(a)!";
+  $("#msg").textContent = texto;
+  var falta = !c ? "Escolha a cidade." : ((c === "rm" || c === "pe") && !outra) ? "Escreva o nome da cidade." : !tipo ? "Escolha o tipo de atendimento." : "";
+  var b = $("#send"); b.setAttribute("aria-disabled", falta ? "true" : "false"); $("#hint").textContent = falta;
+  if (falta) b.removeAttribute("href"); else { b.href = "https://wa.me/" + NUMERO + "?text=" + encodeURIComponent(texto); b.target = "_blank"; b.rel = "noopener"; }
+}
+$("#strip").addEventListener("click", function (e) { var b = e.target.closest(".dia"); if (!b) return; var n = +b.dataset.n; sel = sel === n ? -1 : n; desenhar(); montar(); });
+$("#prev").onclick = function () { pag--; desenhar(); }; $("#next").onclick = function () { pag++; desenhar(); };
+$("#skip").onclick = function () { sel = -1; desenhar(); montar(); };
+$("#send").addEventListener("click", function (e) { if (this.getAttribute("aria-disabled") === "true") e.preventDefault(); });
+document.querySelector("main").addEventListener("input", montar); document.querySelector("main").addEventListener("change", montar);
+var q = new URLSearchParams(location.search);
+["cidade", "tipo"].forEach(function (n) { var v = q.get(n), el = $("#" + n); if (v && [].some.call(el.options, function (o) { return o.value === v; })) el.value = v; });
+desenhar(); montar();
+</script>
+</body>
+</html>
