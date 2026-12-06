@@ -1,0 +1,20 @@
+/* integracao.css: ajustes do menu da home e atalhos para as páginas novas. Não altera style.css. */
+.nav-links{flex-wrap:nowrap}.nav-links a,.nav-cta{white-space:nowrap}
+.nav-links a[aria-current="true"]{font-weight:400}
+.nav-cta{padding:10px 22px;font-size:.85rem}.nav-cta:hover{transform:none}
+.atalhos{background:#f9f7f1;padding:60px 24px 72px;color:#1b241d}.atalhos__wrap{max-width:1140px;margin:0 auto}
+.atalhos__card{background:#fff;border:1px solid #dcd8ca;border-radius:28px;padding:30px;box-shadow:0 18px 44px rgba(28,38,31,.1)}
+.atalhos__card h2{font-family:Lora,Georgia,serif;font-weight:500;font-size:1.7rem;color:#3d6b4a;line-height:1.15}.atalhos__card>p{color:#5d655c;margin:6px 0 18px;max-width:60ch}
+.atalhos__row{display:grid;grid-template-columns:1fr 1fr auto;gap:12px;align-items:end}.atalhos__row label{display:block;font-size:.78rem;color:#5d655c}
+.atalhos__row select{width:100%;margin-top:4px;font:inherit;font-size:.95rem;padding:13px 14px;border:1px solid #d5dcc6;border-radius:16px;background:#fff;color:#1b241d}
+.atalhos__btn,.atalhos__link{display:block;text-align:center;border:0;cursor:pointer;font:inherit;font-weight:600;font-size:.9rem;padding:13px 26px;border-radius:999px;text-decoration:none;color:#fff;background:linear-gradient(135deg,#0e8a58,#22b673)}
+.atalhos__grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:20px}
+.atalhos__item{background:#fff;border:1px solid #dcd8ca;border-radius:22px;padding:22px 18px;display:flex;flex-direction:column;text-align:center;align-items:center}
+.atalhos__icon{width:42px;height:42px;border-radius:50%;background:#e9efe0;display:grid;place-items:center;margin-bottom:10px}.atalhos__icon svg{width:22px;height:22px;stroke:#3d6b4a;fill:none;stroke-width:1.7}
+.atalhos__item h3{font-family:Lora,Georgia,serif;font-weight:500;font-size:1.08rem}.atalhos__item p{font-size:.85rem;color:#5d655c;margin:6px 0 16px;flex:1}.atalhos__item .atalhos__link{width:100%;padding:11px 10px;font-size:.85rem}
+@media(max-width:1100px){.atalhos__grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){.atalhos__row{grid-template-columns:1fr}.atalhos__grid{grid-template-columns:1fr 1fr}.atalhos__card{padding:22px 18px}}
+@media(max-width:480px){.atalhos__grid{grid-template-columns:1fr}}
+.mobile-drawer__panel{overflow-y:auto}
+/* telas baixas: todos os links e o botão cabem no painel */
+@media(max-height:900px){.mobile-drawer__panel{overflow-y:auto}.mobile-drawer__nav{gap:2px;margin:14px 0}.mobile-drawer__nav a{font-size:1.25rem;padding:8px 14px}.mobile-drawer__header{padding-bottom:14px}.mobile-drawer__panel{padding:22px 22px}}
