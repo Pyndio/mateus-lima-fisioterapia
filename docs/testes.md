@@ -26,6 +26,23 @@ Preencha a coluna **Resultado** com *Passou* ou *Falhou* e anote a data.
 | F6 | Botão de WhatsApp | Clicar em um botão de contato | Abre o WhatsApp com a mensagem inicial | |
 | F7 | Imagem substituta | Renomear temporariamente uma imagem e recarregar | Aparece a arte substituta e o layout se mantém | |
 
+### Páginas internas (versão 1.2)
+
+Os itens marcados "automático" foram verificados em navegador de teste com dados simulados. Repita-os no site publicado e preencha a data.
+
+| # | Caso de teste | Passos | Esperado | Resultado |
+| --- | --- | --- | --- | --- |
+| P01 | Menu da página inicial | Passar o mouse sobre cada link | Todos mantêm o mesmo tamanho e nenhum quebra linha | Passou (automático) |
+| P02 | Menu nas páginas internas | Abrir as 5 páginas | Mesmo menu e mesmo botão "Agendar" | Passou (automático) |
+| P03 | Menu no celular | Abrir o menu na largura de 390 px | Lista de links abre e fecha | Passou (automático) |
+| P04 | Formulário rápido da home | Escolher cidade e tipo e clicar em Continuar | Agendamento abre com os dois campos preenchidos | Passou (automático) |
+| P05 | Simulador | Escolher cidade, atendimento, dia e período | Prévia correta e botão do WhatsApp com a mensagem | Passou (automático) |
+| P06 | Simulador sem cidade ou atendimento | Deixar em branco | Botão desativado com aviso | Passou (automático) |
+| P07 | Mapa, cliques | Clicar em um município | Painel mostra o nome e o status | Passou com dados simulados; repetir online |
+| P08 | Mapa, dados reais | Abrir `/area-de-atendimento/` com internet | Mapa de Pernambuco aparece | Pendente |
+| P09 | Mapa sem internet | Bloquear a API do IBGE | Aviso e lista de municípios funcionando | Passou (automático) |
+| P10 | Pílula nas páginas internas | Rolar a página | Camuflada no topo, surge ao rolar | Passou (automático) |
+
 ### Responsividade
 
 | # | Largura | Como testar | Esperado | Resultado |

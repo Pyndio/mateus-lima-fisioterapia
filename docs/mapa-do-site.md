@@ -1,6 +1,6 @@
 # Mapa do Site
 
-Site de **página única**. A navegação por âncoras leva a cada seção.
+Site de **página inicial**. A navegação por âncoras leva a cada seção.
 
 ## Ordem das seções
 
@@ -51,3 +51,21 @@ flowchart LR
     B --> M[WhatsApp abre com mensagem inicial]
     M --> X([Conversa com o profissional])
 ```
+
+
+## Versão 1.2: páginas internas
+
+Até aqui este documento descreve a página inicial. A versão 1.2 acrescentou páginas internas, ligadas pelo mesmo menu.
+
+| Página | Endereço | Conteúdo |
+| --- | --- | --- |
+| Início | `/` | As 10 seções, o formulário rápido e os atalhos |
+| Especialidades | `/especialidades/` | 6 áreas de atuação em cartões |
+| Atendimento | `/area-de-atendimento/` | Mapa de Pernambuco por município e painel do município |
+| Central do Paciente | `/central-do-paciente/` | Preparo, orientações e perguntas frequentes |
+| Agendamento | `/agendamento/` | Simulador de solicitação (botão "Agendar" do menu) |
+| Contato | `/contato/` | Canais de contato, regiões e horários de referência |
+
+**Menu (todas as páginas):** Início, Sobre, Especialidades, Atendimento, Central do Paciente, Contato e o botão "Agendar".
+
+**Fluxo:** Início → formulário rápido → Agendamento → WhatsApp. Alternativas: Área de atendimento → "Solicitar no WhatsApp" ou "Escolher dia e período".

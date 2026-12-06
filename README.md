@@ -4,7 +4,7 @@ Site institucional de fisioterapia domiciliar, desenvolvido como projeto acadêm
 
 ## Site no ar
 
-**https://pyndio.github.io/mateus-lima-fisioterapia/**
+**https://mateuslimafisio.com.br/**
 
 > Projeto acadêmico. Não é o site oficial do profissional.
 
@@ -21,13 +21,16 @@ Página única que apresenta o fisioterapeuta Mateus Lima, explica como funciona
 
 ## Funcionalidades
 
-- 10 seções em página única com menu por âncoras e rolagem suave
-- 6 áreas de atuação em abas
-- 7 perguntas frequentes expansíveis
+- Página inicial com 10 seções, atalhos para as páginas internas e formulário rápido "Peça seu atendimento"
+- 5 páginas internas: Agendamento, Área de atendimento, Especialidades, Central do Paciente e Contato
+- Simulador de solicitação (cidade, atendimento, dia, período e observação) que monta a mensagem e abre o WhatsApp, sem guardar dados
+- Mapa de Pernambuco por município, com destaque para a Região Metropolitana do Recife
+- Menu igual em todas as páginas, com menu para celular
+- 6 áreas de atuação, 7 perguntas frequentes na página inicial e mais dúvidas na Central do Paciente
 - Botões que abrem o WhatsApp com mensagem pré-preenchida
 - Layout responsivo (celular, tablet e computador)
 - Acessibilidade básica: link para pular ao conteúdo, rótulos ARIA e respeito a "reduzir movimento"
-- Metadados de busca e compartilhamento (Open Graph)
+- Metadados de busca e compartilhamento (Open Graph), `sitemap.xml` e `robots.txt`
 
 ## Tecnologias
 
@@ -37,39 +40,46 @@ Página única que apresenta o fisioterapeuta Mateus Lima, explica como funciona
 | Estilo | CSS3 (variáveis, Grid, Flexbox, `@media`) |
 | Comportamento | JavaScript puro (sem bibliotecas) |
 | Fontes | Lora e Plus Jakarta Sans (Google Fonts) |
+| Dados do mapa | API pública do IBGE (limites municipais, sem chave) |
 | Hospedagem | GitHub Pages |
 | Versionamento | Git e GitHub |
 
-Não usa frameworks nem etapa de compilação. Para um site estático de página única, isso reduz peso e complexidade e permite hospedagem gratuita.
+Não usa frameworks nem etapa de compilação. Para um site estático, isso reduz peso e complexidade e permite hospedagem gratuita.
 
 ## Estrutura do projeto
 
 ```
 mateus-lima-fisioterapia/
-├── index.html              # estrutura e textos da página
+├── index.html                  página inicial (com atalhos para as páginas internas)
+├── agendamento/                simulador "Monte sua solicitação" (envia ao WhatsApp)
+├── area-de-atendimento/        mapa de Pernambuco por município (limites do IBGE)
+├── especialidades/             áreas de atuação em cartões
+├── central-do-paciente/        preparo, orientações educativas e perguntas frequentes
+├── contato/                    WhatsApp, e-mail, Instagram, horários e regiões
 ├── css/
-│   └── style.css           # cores, fontes, layout e responsividade
+│   ├── style.css               estilo principal da página inicial
+│   ├── organico.css            fotos orgânicas e textura de Monstera
+│   ├── gota-nav.css            pílula que surge ao rolar (efeito "plim")
+│   └── integracao.css          menu e atalhos da página inicial
 ├── js/
-│   └── main.js             # animações, abas, imagens e botão do WhatsApp
+│   ├── main.js                 comportamento da página inicial
+│   └── gota-nav.js             animação da pílula
 ├── assets/
-│   └── images/             # fotos, folhagens, símbolo e ícones
-├── docs/
-│   ├── escopo.md           # objetivos, público, escopo e critérios de aceite
-│   ├── requisitos.md       # requisitos funcionais, não funcionais, regras e LGPD
-│   ├── mapa-do-site.md     # seções, navegação e fluxo do visitante
-│   ├── identidade-visual.md# paleta, tipografia e imagens
-│   ├── hospedagem.md       # publicação, atualização e solução de problemas
-│   ├── testes.md           # plano de testes e checklist
-│   └── creditos.md         # créditos e licenças
-├── .gitignore
-└── README.md
+│   ├── images/                 fotos, folhagens, símbolo e ícones
+│   ├── paginas.css             estilo compartilhado das páginas internas
+│   └── paginas.js              menu, rodapé e botão do WhatsApp compartilhados
+├── tests/                      scripts de QA (console)
+├── docs/                       documentação (escopo, requisitos, testes, etc.)
+├── sitemap.xml · robots.txt    SEO
+├── CHANGELOG.md                histórico de mudanças
+└── README.md                   apresentação do projeto
 ```
 
 ## Como executar
 
 **Online:** abra o link do site no topo deste README.
 
-**No computador:** baixe o repositório (Code → Download ZIP), extraia e abra o `index.html` no navegador. Não precisa instalar nada.
+**No computador:** baixe o repositório (Code → Download ZIP), extraia e abra a pasta em um servidor local: no VS Code use a extensão *Live Server*, ou rode `python -m http.server 8000` dentro da pasta e abra `http://localhost:8000`. Abrir o `index.html` com duplo clique mostra só a página inicial, porque os links entre pastas precisam de servidor. O mapa precisa de internet.
 
 ## Onde alterar cada coisa
 
@@ -100,9 +110,14 @@ Branch principal: `main`, publicada pelo GitHub Pages. Commits seguem o padrão 
 
 | Nome | Matrícula | Papel |
 | --- | --- | --- |
-| [PREENCHER] | [PREENCHER] | [PREENCHER] |
+| Pedro Pereira | 01927476 | Scrum Master |
+| Virginia Ratis | 01927477 | Dev 1 (conteúdo e formas das fotos) |
+| Rayana Brasil | 01889319 | Dev 2 (pílula de navegação) |
+| Leonardo Ibrahim | 01773992 | Tester 1 (QA funcional) |
+| Ian Rodrigues | 01925562 | Tester 2 (QA de mensagens e celular) |
+| Daniel Fraga | 01938613 | Documentador |
 
-**Disciplina / Professor:** [PREENCHER]
+**Disciplina / Professor:** Web Coding / Professor Felipe
 
 ## Licença
 
