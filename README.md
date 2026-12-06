@@ -4,7 +4,7 @@ Site institucional de fisioterapia domiciliar, desenvolvido como projeto acadêm
 
 ## Site no ar
 
-**https://pyndio.github.io/mateus-lima-fisioterapia/**
+**https://mateuslimafisio.com.br/**
 
 > Projeto acadêmico. Não é o site oficial do profissional.
 
@@ -100,9 +100,14 @@ Branch principal: `main`, publicada pelo GitHub Pages. Commits seguem o padrão 
 
 | Nome | Matrícula | Papel |
 | --- | --- | --- |
-| [PREENCHER] | [PREENCHER] | [PREENCHER] |
+| Pedro Pereira | 01927476 | Scrum Master |
+| Virginia Ratis | 01927477 | Dev 1 (conteúdo e formas das fotos) |
+| Rayana Brasil | 01889319 | Dev 2 (pílula de navegação) |
+| Leonardo Ibrahim | 01773992 | Tester 1 (QA funcional) |
+| Ian Rodrigues | 01925562 | Tester 2 (QA de mensagens e celular) |
+| Daniel Fraga | 01938613 | Documentador |
 
-**Disciplina / Professor:** [PREENCHER]
+**Disciplina / Professor:** Web Coding / Professor Felipe
 
 ## Licença
 
