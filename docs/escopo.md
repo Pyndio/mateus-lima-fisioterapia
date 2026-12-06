@@ -2,7 +2,7 @@
 
 ## 1. Visão geral
 
-Site institucional de página única (*one page*) para o fisioterapeuta **Mateus Lima**, que presta atendimento domiciliar na Grande Recife. O objetivo do site é apresentar o profissional, explicar como funciona o atendimento em casa e levar o visitante a iniciar uma conversa pelo WhatsApp.
+Site institucional multipáginas (página inicial e páginas internas) para o fisioterapeuta **Mateus Lima**, que presta atendimento domiciliar na Grande Recife. O objetivo do site é apresentar o profissional, explicar como funciona o atendimento em casa e levar o visitante a iniciar uma conversa pelo WhatsApp.
 
 > Projeto acadêmico. Não é o site oficial do profissional.
 
@@ -35,7 +35,7 @@ O site responde às três perguntas em uma única página e leva ao contato dire
 
 ## 5. Escopo incluído
 
-- Página única com 10 blocos: topo, sobre, frase de cuidado, abordagem, áreas de atuação, três passos, formação, perguntas frequentes, contato e rodapé.
+- Página inicial com 10 blocos: topo, sobre, frase de cuidado, abordagem, áreas de atuação, três passos, formação, perguntas frequentes, contato e rodapé.
 - 6 áreas de atuação: neurológica, traumato-ortopédica, joelho e músculos, cardiorrespiratória, cuidados paliativos e reabilitação funcional.
 - 7 perguntas frequentes.
 - Botão de contato que abre o WhatsApp com mensagem pré-preenchida.
@@ -44,13 +44,15 @@ O site responde às três perguntas em uma única página e leva ao contato dire
 - Acessibilidade básica (link para pular ao conteúdo, rótulos ARIA, respeito a "reduzir movimento").
 - Metadados para busca e compartilhamento (título, descrição, Open Graph).
 - Documentação do projeto e publicação online.
+- Versão 1.2: páginas internas de Agendamento (simulador que envia ao WhatsApp), Área de atendimento (mapa de Pernambuco por município), Especialidades, Central do Paciente e Contato, com menu único.
+- Domínio próprio (mateuslimafisio.com.br) com HTTPS.
 
 ## 5.1 Fora do escopo
 
 - Painel administrativo, login ou banco de dados.
-- Agendamento online, pagamento ou prontuário.
-- Blog, múltiplas páginas ou área do paciente.
-- Domínio próprio e e-mail profissional (o endereço é o do GitHub Pages).
+- Agendamento online com confirmação de horário, pagamento ou prontuário. (O simulador só monta a mensagem de WhatsApp.)
+- Blog, depoimentos, PDFs educativos e área do paciente com login (previstos para versões futuras).
+- E-mail profissional no domínio do site (o contato é por WhatsApp, e-mail pessoal e Instagram).
 - Produção de fotos e textos novos pelo estudante: foram fornecidos pelo profissional.
 
 ## 6. Premissas e restrições

@@ -14,6 +14,13 @@
 | RF08 | O menu deve levar a cada seção da página com rolagem suave (`scroll-behavior: smooth`). | Média |
 | RF09 | O site deve indicar as cidades atendidas. | Média |
 | RF10 | Se uma imagem não carregar, o site deve mostrar uma imagem substituta e manter o layout. | Baixa |
+| RF11 | O simulador deve montar uma mensagem com cidade, atendimento, dia e período e abrir o WhatsApp para o visitante revisar e enviar. | Alta |
+| RF12 | O simulador não deve confirmar horário nem armazenar informações. | Alta |
+| RF13 | A página inicial deve levar cidade e tipo de atendimento já preenchidos ao simulador. | Média |
+| RF14 | O mapa deve mostrar os municípios de Pernambuco, destacar a Região Metropolitana do Recife e permitir escolher um município. | Alta |
+| RF15 | Se o mapa não carregar, a página deve avisar e manter a lista de municípios funcionando. | Média |
+| RF16 | Todas as páginas devem ter o mesmo menu, com menu próprio para celular. | Alta |
+| RF17 | A Central do Paciente deve trazer preparo, orientações educativas e perguntas frequentes, sem prescrição individual. | Média |
 
 ## Requisitos não funcionais (RNF)
 
@@ -27,6 +34,7 @@
 | RNF06 | **Manutenibilidade**: permitir alterar texto, cor e foto sem mexer na lógica. | Separação em `index.html`, `css/style.css`, `js/main.js` e `assets/` |
 | RNF07 | **Disponibilidade**: ficar no ar sem custo e sem servidor próprio. | GitHub Pages (site estático) |
 | RNF08 | **Segurança**: não conter credenciais, senhas ou chaves. | Site estático; nenhum segredo no repositório |
+| RNF09 | **Custo**: não usar banco de dados, login nem serviço pago. | Páginas estáticas e API pública do IBGE, sem chave |
 
 ## Regras de negócio e de conteúdo
 
@@ -44,6 +52,9 @@
 - Os únicos dados pessoais publicados são os do próprio profissional (nome, registro, contato), divulgados por ele com finalidade profissional.
 - Ao tocar no botão de WhatsApp, a conversa passa a ocorrer na plataforma WhatsApp, fora do controle do site.
 - Fontes são carregadas do Google Fonts, o que envia o endereço IP do visitante ao Google. Se isso for um problema, as fontes podem ser hospedadas dentro do projeto.
+
+- O simulador e o mapa não gravam dados. A mensagem só sai do dispositivo se o visitante a enviar pelo WhatsApp, e o campo de observação avisa para não informar dados de saúde.
+- O mapa faz uma consulta pública ao IBGE para obter limites municipais; nenhuma informação do visitante é enviada nela.
 
 ## Rastreabilidade (requisito → onde está implementado)
 

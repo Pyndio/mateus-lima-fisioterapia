@@ -14,3 +14,7 @@
 ## Licença do código
 
 Sem licença de código aberto definida. Os direitos sobre textos, fotos e marca pertencem ao profissional e aos respectivos autores. O repositório é público apenas para avaliação acadêmica.
+
+## Dados do mapa
+
+Limites municipais e nomes dos municípios: IBGE, por meio das APIs públicas de malhas geográficas e de localidades (uso público, sem chave).
