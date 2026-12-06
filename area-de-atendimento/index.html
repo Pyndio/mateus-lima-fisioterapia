@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Área de atendimento: mapa de Pernambuco | Mateus Lima, Fisioterapeuta</title>
+<meta name="description" content="Veja no mapa de Pernambuco onde o fisioterapeuta Mateus Lima atende em domicílio: Recife, Olinda, Paulista, Jaboatão e demais municípios da Região Metropolitana, conforme disponibilidade.">
+<link rel="canonical" href="https://mateuslimafisio.com.br/area-de-atendimento/"><link rel="icon" href="../assets/images/favicon-64.png">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/paginas.css">
+<style>
+.t{display:grid;grid-template-columns:1.25fr .75fr;gap:24px;align-items:start}
+.mapa{background:#18211b;border-radius:24px;padding:14px;color:#dfe8cf}
+.tools{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap}.tb{font:inherit;font-size:.84rem;padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:none;color:#dfe8cf;cursor:pointer}.tb[aria-pressed=true]{background:#dfe8cf;color:#18211b;border-color:#dfe8cf}
+.stage{position:relative;min-height:240px}svg.mp{width:100%;height:auto;display:block;max-height:520px}
+.mun{fill:#2c392f;stroke:#18211b;stroke-width:.7px;vector-effect:non-scaling-stroke;fill-rule:evenodd;cursor:pointer;transition:fill .12s}.mun.r{fill:#5f9d78}.mun.p{fill:#22b673}.mun:hover{fill:#cfe8c0}.mun.on{fill:#dfb8a3;stroke:#fff;stroke-width:2px}
+.lb{font:600 10px 'Plus Jakarta Sans',sans-serif;fill:#fff;text-anchor:middle;paint-order:stroke;stroke:#18211b;stroke-width:3px;pointer-events:none}svg:not(.z) .lb{display:none}
+.tip{position:absolute;pointer-events:none;background:#fff;color:#18211b;font-size:.8rem;font-weight:600;padding:5px 10px;border-radius:10px;box-shadow:0 6px 16px rgba(0,0,0,.4);white-space:nowrap;z-index:5}.tip small{display:block;font-weight:400;color:#5d655c}
+.carr{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:#aebaa5;font-size:.9rem;padding:20px}
+.leg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.78rem;color:#aebaa5;padding:10px 4px 0}.leg i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:#2c392f;border:1px solid #4a5a4d}.leg i.p{background:#22b673;border-color:#22b673}.leg i.r{background:#5f9d78;border-color:#5f9d78}.fonte{font-size:.72rem;color:#7f8c80;padding:4px}
+.pn{background:#fff;border:1px solid var(--line);border-radius:24px;padding:24px}.pn h2{font-size:1.5rem;color:var(--gr);margin-bottom:6px}.sel{display:inline-block;font-size:.78rem;font-weight:600;padding:4px 12px;border-radius:999px;background:#e4eed6;color:var(--gr);margin-bottom:10px}.pn p{color:var(--mut);font-size:.94rem}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 10px;align-items:center}.acts a.l{font-size:.88rem;color:var(--gr)}.av{font-size:.78rem;color:var(--mut);border-top:1px solid var(--line);padding-top:10px;margin-top:4px}
+.lh{margin:16px 0 8px;font-size:.85rem;color:var(--mut)}.lista{display:flex;flex-wrap:wrap;gap:7px}.lista button{font:inherit;font-size:.8rem;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--ink)}.lista button[aria-pressed=true]{background:var(--dk);border-color:var(--dk);color:#fff}
+@media(max-width:900px){.t{grid-template-columns:1fr}}
+</style></head>
+<body data-base="../" data-pagina="atendimento">
+<main class="page"><h1>Onde o Mateus atende</h1><p class="lead">Atendimento domiciliar na Região Metropolitana do Recife. Passe o mouse ou toque em um município do mapa para ver como funciona e falar direto pelo WhatsApp.</p>
+<div class="t">
+  <div class="mapa">
+    <div class="tools"><button type="button" class="tb" id="zPE" aria-pressed="true">Pernambuco inteiro</button><button type="button" class="tb" id="zRM" aria-pressed="false">Região Metropolitana do Recife</button></div>
+    <div class="stage" id="stage"><svg class="mp" id="mp" viewBox="0 0 900 340" role="img" aria-label="Mapa de Pernambuco por município. Use a lista ao lado para escolher pelo teclado."></svg><div class="tip" id="tip" hidden></div><p class="carr" id="carr">Carregando o mapa de Pernambuco…</p></div>
+    <div class="leg"><span><i class="p"></i>Atendimento regular</span><span><i class="r"></i>Região Metropolitana (consulte)</span><span><i></i>Demais municípios (sob consulta)</span></div>
+    <p class="fonte">Limites municipais: IBGE.</p>
+  </div>
+  <div>
+    <section class="pn" aria-live="polite"><span class="sel" id="sb"></span><h2 id="st"></h2><p id="sd"></p>
+      <div class="acts"><a class="btn" id="sz" target="_blank" rel="noopener">Solicitar no WhatsApp</a><a class="l" href="../agendamento/">Escolher dia e período</a></div>
+      <p class="av">A disponibilidade é confirmada pelo Mateus no WhatsApp. O mapa é só uma referência e não confirma agenda.</p></section>
+    <p class="lh">Ou escolha pela lista:</p><div class="lista" id="lista"></div>
+  </div>
+</div></main>
+<script src="../assets/paginas.js"></script>
+<script>
+var RM = ["Recife", "Olinda", "Paulista", "Jaboatão dos Guararapes", "Abreu e Lima", "Araçoiaba", "Cabo de Santo Agostinho", "Camaragibe", "Igarassu", "Ilha de Itamaracá", "Ipojuca", "Itapissuma", "Moreno", "São Lourenço da Mata"];
+var norm = function (s) { return String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); };
+var RMn = RM.map(norm), PRn = RM.slice(0, 4).map(norm);
+var GEO = ["https://servicodados.ibge.gov.br/api/v4/malhas/estados/26?formato=application/vnd.geo+json&intrarregiao=municipio&qualidade=minima",
+           "https://servicodados.ibge.gov.br/api/v3/malhas/estados/26?formato=application/vnd.geo+json&intrarregiao=municipio&qualidade=minima"];
+var NOMES = "https://servicodados.ibge.gov.br/api/v1/localidades/estados/26/municipios";
+var $ = function (s) { return document.getElementById(s); }, svg = $("mp"), VB_PE = "", VB_RM = "";
+function nivel(n) { var k = norm(n); return PRn.indexOf(k) > -1 ? 2 : RMn.indexOf(k) > -1 ? 1 : 0; }
+
+function mostrar(n) {
+  var outra = n === "*", s = outra ? 0 : nivel(n);
+  [].forEach.call(svg.querySelectorAll(".mun"), function (p) { p.classList.toggle("on", !outra && p.dataset.n === n); });
+  [].forEach.call($("lista").querySelectorAll("button"), function (b) { b.setAttribute("aria-pressed", b.dataset.n === n); });
+  $("st").textContent = outra ? "Outras localidades de Pernambuco" : n;
+  $("sb").textContent = s === 2 ? "Atendimento domiciliar regular" : s === 1 ? "Conforme disponibilidade" : "Sob consulta";
+  $("sd").textContent = s === 2 ? "O Mateus atende em domicílio em " + n + ". Combine o dia e o período e ele confirma a disponibilidade pelo WhatsApp."
+    : s === 1 ? n + " fica na Região Metropolitana do Recife. O atendimento depende da disponibilidade do Mateus: consulte pelo WhatsApp."
+    : "Fora da Região Metropolitana o atendimento é avaliado caso a caso. Conte onde você está e o Mateus responde se é possível.";
+  $("sz").href = WA(outra ? "Olá, Mateus! Moro em outra localidade de Pernambuco e gostaria de saber se há possibilidade de atendimento domiciliar." : "Olá, Mateus! Moro em " + n + " e gostaria de saber sobre atendimento domiciliar na minha cidade.");
+}
+function zoom(rm) { svg.setAttribute("viewBox", rm ? VB_RM : VB_PE); svg.setAttribute("class", "mp" + (rm ? " z" : "")); $("zRM").setAttribute("aria-pressed", rm); $("zPE").setAttribute("aria-pressed", !rm); }
+
+function desenhar(geo, nomes) {
+  var minX = 1e9, maxX = -1e9, minY = 1e9, maxY = -1e9, ign = function (f) { var n = nomes[String(f.properties.codarea || f.properties.CD_MUN || f.properties.id)] || ""; return norm(n) === "fernando de noronha"; };
+  var polis = function (g) { return g.type === "Polygon" ? [g.coordinates] : g.coordinates; };
+  geo.features.forEach(function (f) { if (ign(f)) return; polis(f.geometry).forEach(function (po) { po.forEach(function (r) { r.forEach(function (p) { minX = Math.min(minX, p[0]); maxX = Math.max(maxX, p[0]); minY = Math.min(minY, p[1]); maxY = Math.max(maxY, p[1]); }); }); }); });
+  var cos = Math.cos(((minY + maxY) / 2) * Math.PI / 180), k = 900 / ((maxX - minX) * cos), H = (maxY - minY) * k;
+  var rb = [1e9, 1e9, -1e9, -1e9], lab = {};
+  var html = geo.features.map(function (f) {
+    if (ign(f)) return "";
+    var n = nomes[String(f.properties.codarea || f.properties.CD_MUN || f.properties.id)] || "", s = nivel(n), d = "", b = [1e9, 1e9, -1e9, -1e9];
+    polis(f.geometry).forEach(function (po) { po.forEach(function (r) {
+      d += "M" + r.map(function (p) { var x = (p[0] - minX) * cos * k, y = (maxY - p[1]) * k; b = [Math.min(b[0], x), Math.min(b[1], y), Math.max(b[2], x), Math.max(b[3], y)]; return x.toFixed(1) + " " + y.toFixed(1); }).join("L") + "Z"; }); });
+    if (s > 0) rb = [Math.min(rb[0], b[0]), Math.min(rb[1], b[1]), Math.max(rb[2], b[2]), Math.max(rb[3], b[3])];
+    if (s === 2) lab[n] = [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2];
+    return '<path class="mun' + (s === 2 ? " p" : s === 1 ? " r" : "") + '" data-n="' + n + '" d="' + d + '"/>';
+  }).join("");
+  VB_PE = "0 0 900 " + H.toFixed(0);
+  var pad = Math.max(rb[2] - rb[0], rb[3] - rb[1]) * 0.12, w = rb[2] - rb[0] + 2 * pad, h = rb[3] - rb[1] + 2 * pad;
+  VB_RM = [rb[0] - pad, rb[1] - pad, w, h].map(function (v) { return v.toFixed(1); }).join(" ");
+  svg.innerHTML = html + Object.keys(lab).map(function (n) { return '<text class="lb" style="font-size:' + (w / 34).toFixed(1) + 'px" x="' + lab[n][0].toFixed(1) + '" y="' + lab[n][1].toFixed(1) + '">' + n.replace(" dos Guararapes", "") + "</text>"; }).join("");
+  $("carr").hidden = true; zoom(false); mostrar("Recife");
+}
+function pegar(u) { return fetch(u).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
+Promise.all([pegar(GEO[0]).catch(function () { return pegar(GEO[1]); }), pegar(NOMES)]).then(function (r) {
+  var nomes = {}; r[1].forEach(function (m) { nomes[String(m.id)] = m.nome; }); if (!r[0].features || !r[1].length) throw 0; desenhar(r[0], nomes);
+}).catch(function () { $("carr").textContent = "Não foi possível carregar o mapa agora. Escolha o município na lista ao lado."; });
+
+$("lista").innerHTML = RM.map(function (n) { return '<button type="button" data-n="' + n + '">' + n + "</button>"; }).join("") + '<button type="button" data-n="*">Outra localidade de PE</button>';
+$("lista").addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) mostrar(b.dataset.n); });
+svg.addEventListener("click", function (e) { var p = e.target.closest(".mun"); if (p && p.dataset.n) mostrar(p.dataset.n); });
+svg.addEventListener("mousemove", function (e) {
+  var p = e.target.closest(".mun"), t = $("tip"); if (!p || !p.dataset.n) { t.hidden = true; return; }
+  var s = nivel(p.dataset.n), r = $("stage").getBoundingClientRect();
+  t.innerHTML = p.dataset.n + "<small>" + (s === 2 ? "Atendimento regular" : s === 1 ? "Consulte" : "Sob consulta") + "</small>"; t.hidden = false; t.style.left = (e.clientX - r.left + 12) + "px"; t.style.top = (e.clientY - r.top + 12) + "px";
+});
+svg.addEventListener("mouseleave", function () { $("tip").hidden = true; });
+$("zRM").onclick = function () { zoom(true); }; $("zPE").onclick = function () { zoom(false); };
+mostrar("Recife");
+</script></body></html>

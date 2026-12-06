@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Especialidades de fisioterapia domiciliar | Mateus Lima, Fisioterapeuta</title>
+<meta name="description" content="Reabilitação neurológica, traumato-ortopédica, cardiorrespiratória, cuidados paliativos e mais. Fisioterapia domiciliar em Recife, Olinda, Paulista e Jaboatão.">
+<link rel="canonical" href="https://mateuslimafisio.com.br/especialidades/"><link rel="icon" href="../assets/images/favicon-64.png"><link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="../assets/paginas.css">
+<style>.g{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.c{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column}.c h2{font-size:1.25rem;color:var(--gr);margin-bottom:8px}.c p{color:var(--mut);font-size:.94rem;flex:1}.c .btn{margin-top:16px;align-self:flex-start;padding:11px 20px;font-size:.88rem}.nota{margin-top:22px;font-size:.84rem;color:var(--mut)}@media(max-width:900px){.g{grid-template-columns:1fr}}</style></head>
+<body data-base="../" data-pagina="especialidades">
+<main class="page"><h1>Especialidades</h1><p class="lead">Áreas em que o Mateus atua em domicílio. Em todas, o plano nasce de uma avaliação individual, e nada aqui substitui essa avaliação.</p>
+<div class="g" id="g"></div>
+<p class="nota">As descrições são educativas e não prometem resultados. Em caso de emergência, ligue 192 (SAMU).</p></main>
+<script src="../assets/paginas.js"></script>
+<script>
+var E=[["Reabilitação neurológica","Acompanhamento de pessoas com condições que afetam o sistema nervoso, buscando recuperar movimento, equilíbrio e autonomia no ritmo de cada um."],
+["Traumato-ortopédica","Cuidado após fraturas, cirurgias e lesões, com exercícios e recursos para recuperar força, mobilidade e função das articulações."],
+["Joelho e dores musculares","Avaliação das causas da dor e plano com exercícios e recursos como eletroestimulação, ultrassom e ventosaterapia, conforme cada caso."],
+["Fisioterapia cardiorrespiratória","Cuidado com a função do coração e dos pulmões, com a experiência de quem atua em terapia intensiva."],
+["Cuidados paliativos","Fisioterapia voltada ao conforto, à dignidade e à qualidade de vida do paciente, com respeito e apoio à família."],
+["Reabilitação funcional","Plano pensado para o seu objetivo, com atividades que ajudam a voltar a fazer o que importa na rotina."]];
+document.getElementById("g").innerHTML=E.map(function(e,i){return '<section class="c"><h2>'+e[0]+'</h2><p>'+e[1]+'</p><a class="btn" data-i="'+i+'" target="_blank" rel="noopener">Conversar com o Mateus</a></section>'}).join("");
+[].forEach.call(document.querySelectorAll("[data-i]"),function(a){a.href=WA("Olá, Mateus! Vim pelo seu site e gostaria de saber mais sobre "+E[a.dataset.i][0].toLowerCase()+".")});
+</script></body></html>
